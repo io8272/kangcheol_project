@@ -1,0 +1,15 @@
+# Unity project files in the "kangcheol_project" subfolder
+kangcheol_project/Library/
+kangcheol_project/Temp/
+kangcheol_project/Obj/
+kangcheol_project/Build/
+kangcheol_project/Builds/
+kangcheol_project/Logs/
+kangcheol_project/UserSetting/
+kangcheol_project/MemoryCaptures/
+
+# Visual Studio / Rider files
+.vs/
+*.csproj
+*.sln
+*.suo
